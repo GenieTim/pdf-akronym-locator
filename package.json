@@ -3,6 +3,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "csv-parser": "^2.3.0"
+    "csv-parser": "^3.2.1"
   }
 }
